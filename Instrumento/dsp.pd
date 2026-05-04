@@ -1,0 +1,16 @@
+#N canvas 603 170 681 588 12;
+#X obj 110 136 tgl 19 0 empty empty On/Off 0 -10 0 12 #feffc6 #000000 #000000 0 1;
+#X msg 110 176 \; pd dsp \$1;
+#X msg 157 76 0;
+#X obj 157 136 bng 19 250 50 0 empty empty Panic! 0 -10 0 12 #ff0400 #000000 #000000;
+#X text 21 30 Activate/Desactivate DSP with Panic option;
+#X text 21 9 Autoras: Laura Linares Piqueras y Ana Mª Soler Guijarro;
+#X text 480 10 Lutheria Digital;
+#X text 480 37 ENTI;
+#X obj 110 75 inlet;
+#X text 22 53 Fecha: 31/03/2025;
+#X connect 0 0 1 0;
+#X connect 2 0 0 0;
+#X connect 3 0 2 0;
+#X connect 8 0 0 0;
+#X coords 0 -1 1 1 100 60 1 100 100;
